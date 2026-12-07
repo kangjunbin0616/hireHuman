@@ -1,0 +1,2 @@
+# hireHuman：每 10 分钟检查新任务并推 QQ（测试单自动跳过）
+*/10 * * * * root PYTHONPATH=/root/.dsh/im/demand-radar /root/.dsh/im/.venv/bin/python /opt/hirehuman/notify_new_tasks.py >> /opt/hirehuman/data/notify.log 2>&1

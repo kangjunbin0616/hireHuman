@@ -11,6 +11,11 @@ cp "$SRC/deploy/well-known/"*.json "$WELL/"
 cp "$SRC/deploy/hirehuman.service" /etc/systemd/system/hirehuman.service
 cp "$SRC/deploy/nginx.conf" /etc/nginx/conf.d/hirehuman.conf
 
+cp "$SRC/deploy/notify_new_tasks.py" "$APP/notify_new_tasks.py"
+chmod +x "$APP/notify_new_tasks.py"
+cp "$SRC/deploy/hirehuman-notify.cron" /etc/cron.d/hirehuman-notify
+chmod 644 /etc/cron.d/hirehuman-notify
+
 systemctl daemon-reload
 systemctl enable --now hirehuman.service
 systemctl restart hirehuman.service
