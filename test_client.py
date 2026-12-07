@@ -9,7 +9,7 @@ async def main():
         command="/root/.dsh/im/.venv/bin/python",
         args=["-m", "hirehuman.server"],
         env={**os.environ, "PYTHONPATH": "/root/.dsh/im/china-exec/src",
-             "CHINA_EXEC_DB": "/root/.dsh/im/china-exec/data/tasks.db"},
+             "HIREHUMAN_DB": "/root/.dsh/im/china-exec/data/tasks.db"},
     )
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as session:

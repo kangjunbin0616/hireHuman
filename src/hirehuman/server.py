@@ -20,7 +20,7 @@ from typing import Any, Dict, List, Optional
 
 from mcp.server.mcpserver import MCPServer
 
-DB = os.environ.get("CHINA_EXEC_DB", os.path.join(os.path.dirname(__file__), "../../data/tasks.db"))
+DB = os.environ.get("HIREHUMAN_DB", os.path.join(os.path.dirname(__file__), "../../data/tasks.db"))
 
 # ---------------------------------------------------------------- 能力目录
 # 只做工科相关的任务：低端跑腿拼不过低成本地区，这里卖的是"工程师的判断"。

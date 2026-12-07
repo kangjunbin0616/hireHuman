@@ -52,7 +52,7 @@ All responses are structured JSON, not prose, so an agent can branch on them dir
     "china-engineering-executor": {
       "command": "python",
       "args": ["-m", "hirehuman.server"],
-      "env": { "CHINA_EXEC_DB": "/path/to/tasks.db" }
+      "env": { "HIREHUMAN_DB": "/path/to/tasks.db" }
     }
   }
 }
@@ -110,7 +110,7 @@ agent → list_capabilities(city="东莞")
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -e .
-CHINA_EXEC_DB=./data/tasks.db python -m hirehuman.server
+HIREHUMAN_DB=./data/tasks.db python -m hirehuman.server
 ```
 
 Test the MCP handshake:

@@ -20,7 +20,7 @@
       "runtimeHint": "python",
       "environmentVariables": [
         {
-          "name": "CHINA_EXEC_DB",
+          "name": "HIREHUMAN_DB",
           "description": "Path to the local task database (SQLite file).",
           "isRequired": false
         }

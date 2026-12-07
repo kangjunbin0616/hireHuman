@@ -2,7 +2,7 @@ import os
 import sys
 import tempfile
 
-os.environ["CHINA_EXEC_DB"] = os.path.join(tempfile.mkdtemp(), "tasks.db")
+os.environ["HIREHUMAN_DB"] = os.path.join(tempfile.mkdtemp(), "tasks.db")
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from hirehuman.server import (  # noqa: E402
