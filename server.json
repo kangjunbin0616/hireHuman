@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kangjunbin/china-engineering-executor",
+  "title": "China Engineering Executor",
+  "description": "Hire a vetted engineer in China's manufacturing belts (Shenzhen / Dongguan / Ningbo / Suzhou / Foshan) for on-site work an AI agent cannot do: factory capability audits, DFM manufacturability review, first-article inspection, NPI pilot-line support, failure analysis, tooling acceptance, quality-system audits, material substitution, PCBA/EMC verification, and BOM cost breakdown. Every task returns a structured evidence package with photos, measurements, and engineering findings.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/kangjunbin/china-exec",
+  "repository": {
+    "url": "https://github.com/kangjunbin/china-exec",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "china-exec",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "python",
+      "environmentVariables": [
+        {
+          "name": "CHINA_EXEC_DB",
+          "description": "Path to the local task database (SQLite file).",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
