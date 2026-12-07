@@ -41,6 +41,15 @@ All responses are structured JSON, not prose, so an agent can branch on them dir
 
 ---
 
+## Live endpoint
+
+```
+https://v2rayown.duckdns.org/mcp      (streamable HTTP, TLS)
+https://v2rayown.duckdns.org/health   (health check)
+```
+
+Listed in the official MCP Registry as `io.github.kangjunbin0616/hirehuman`.
+
 ## Install
 
 ### Option A — run locally (stdio)
