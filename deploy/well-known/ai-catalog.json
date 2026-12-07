@@ -1,0 +1,14 @@
+{
+  "specVersion": "1.0",
+  "publisher": {
+    "name": "hireHuman",
+    "url": "https://github.com/kangjunbin0616/hireHuman"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:v2rayown.duckdns.org:mcp:hirehuman",
+      "type": "application/mcp-server-card+json",
+      "url": "https://v2rayown.duckdns.org/.well-known/mcp-server-card.json"
+    }
+  ]
+}
