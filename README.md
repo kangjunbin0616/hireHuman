@@ -1,4 +1,4 @@
-# China Engineering Executor — MCP Server
+# hireHuman — China Engineering Executor (MCP Server)
 
 Hire a **vetted engineer in China's manufacturing belts** for work an AI agent cannot do:
 being physically on a factory floor and making an engineering judgment.
@@ -51,7 +51,7 @@ All responses are structured JSON, not prose, so an agent can branch on them dir
   "mcpServers": {
     "china-engineering-executor": {
       "command": "python",
-      "args": ["-m", "china_exec.server"],
+      "args": ["-m", "hirehuman.server"],
       "env": { "CHINA_EXEC_DB": "/path/to/tasks.db" }
     }
   }
@@ -61,7 +61,7 @@ All responses are structured JSON, not prose, so an agent can branch on them dir
 ### Option B — remote (streamable HTTP)
 
 ```bash
-MCP_TRANSPORT=http PORT=8000 python -m china_exec.server
+MCP_TRANSPORT=http PORT=8000 python -m hirehuman.server
 ```
 
 ```jsonc
@@ -110,7 +110,7 @@ agent → list_capabilities(city="东莞")
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -e .
-CHINA_EXEC_DB=./data/tasks.db python -m china_exec.server
+CHINA_EXEC_DB=./data/tasks.db python -m hirehuman.server
 ```
 
 Test the MCP handshake:

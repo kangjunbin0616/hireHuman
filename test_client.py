@@ -7,7 +7,7 @@ from mcp.client.stdio import stdio_client
 async def main():
     params = StdioServerParameters(
         command="/root/.dsh/im/.venv/bin/python",
-        args=["-m", "china_exec.server"],
+        args=["-m", "hirehuman.server"],
         env={**os.environ, "PYTHONPATH": "/root/.dsh/im/china-exec/src",
              "CHINA_EXEC_DB": "/root/.dsh/im/china-exec/data/tasks.db"},
     )

@@ -5,7 +5,7 @@ import tempfile
 os.environ["CHINA_EXEC_DB"] = os.path.join(tempfile.mkdtemp(), "tasks.db")
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
-from china_exec.server import (  # noqa: E402
+from hirehuman.server import (  # noqa: E402
     CAPABILITIES, cancel_task, create_task, get_task, list_capabilities)
 
 

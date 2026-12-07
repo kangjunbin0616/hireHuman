@@ -1,12 +1,12 @@
 [project]
-name = "china-exec"
+name = "hirehuman"
 version = "0.1.0"
 description = "MCP server: hire a vetted engineer in China's manufacturing belts for on-site engineering tasks AI cannot perform"
 requires-python = ">=3.10"
 dependencies = ["mcp>=2.0"]
 
 [project.scripts]
-china-exec = "china_exec.server:main"
+hirehuman = "hirehuman.server:main"
 
 [build-system]
 requires = ["setuptools>=68"]

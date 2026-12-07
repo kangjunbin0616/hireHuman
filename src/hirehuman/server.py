@@ -156,7 +156,7 @@ def _task_row(row) -> Dict[str, Any]:
 # ---------------------------------------------------------------- MCP Server
 
 mcp = MCPServer(
-    name="china-engineering-executor",
+    name="hireHuman",
     title="China Engineering Executor",
     description=(
         "Hire a vetted engineer in China's manufacturing belts (Shenzhen/Dongguan/Ningbo/"
@@ -172,7 +172,7 @@ mcp = MCPServer(
         "require illegal activity, identity fraud, financial transactions, or surveillance. "
         "All results are structured JSON, not prose."
     ),
-    website_url="https://example.com/china-exec",
+    website_url="https://github.com/kangjunbin0616/hireHuman",
 )
 
 
